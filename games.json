@@ -1543,7 +1543,7 @@
   {
     "id": 68,
     "title": "Bowmasters",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Bowmasters",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Bowmasters - Fun HTML5 game",
@@ -1565,7 +1565,7 @@
   {
     "id": 69,
     "title": "OvO B",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=OvO%20B",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play OvO B - Fun HTML5 game",
@@ -1587,7 +1587,7 @@
   {
     "id": 70,
     "title": "Game 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 2 - Fun HTML5 game",
@@ -1609,7 +1609,7 @@
   {
     "id": 71,
     "title": "OvO Dimensions",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=OvO%20Dimensions",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play OvO Dimensions - Fun HTML5 game",
@@ -1631,7 +1631,7 @@
   {
     "id": 72,
     "title": "Gladihoppers",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Gladihoppers",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Gladihoppers - Fun HTML5 game",
@@ -1653,7 +1653,7 @@
   {
     "id": 73,
     "title": "Ice Dodo - Play Online at Onionfist.com",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Ice%20Dodo%20-%20Play%20Online%20at%20Onionfist.com",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Ice Dodo - Play Online at Onionfist.com - Fun HTML5 game",
@@ -1675,7 +1675,7 @@
   {
     "id": 74,
     "title": "Block Blast Puzzle",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Block%20Blast%20Puzzle",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Block Blast Puzzle - Fun HTML5 game",
@@ -1697,7 +1697,7 @@
   {
     "id": 75,
     "title": "Jetpack Joyride",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Jetpack%20Joyride",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Jetpack Joyride - Fun HTML5 game",
@@ -1719,7 +1719,7 @@
   {
     "id": 76,
     "title": "Friday Night Funkin'",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Friday%20Night%20Funkin'",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Friday Night Funkin' - Fun HTML5 game",
@@ -1741,7 +1741,7 @@
   {
     "id": 77,
     "title": "Sprunki",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Sprunki",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Sprunki - Fun HTML5 game",
@@ -1763,7 +1763,7 @@
   {
     "id": 78,
     "title": "Temple Run 2",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Temple%20Run%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Temple Run 2 - Fun HTML5 game",
@@ -1785,7 +1785,7 @@
   {
     "id": 79,
     "title": "Game 11",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2011",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 11 - Fun HTML5 game",
@@ -1807,7 +1807,7 @@
   {
     "id": 80,
     "title": "Subway Surfers",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers - Fun HTML5 game",
@@ -1829,7 +1829,7 @@
   {
     "id": 81,
     "title": "AttackHole",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=AttackHole",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play AttackHole - Fun HTML5 game",
@@ -1851,7 +1851,7 @@
   {
     "id": 82,
     "title": "Game 14",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2014",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 14 - Fun HTML5 game",
@@ -1873,7 +1873,7 @@
   {
     "id": 83,
     "title": "ColorWaterSort3D",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=ColorWaterSort3D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play ColorWaterSort3D - Fun HTML5 game",
@@ -1895,7 +1895,7 @@
   {
     "id": 84,
     "title": "Game 16",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2016",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 16 - Fun HTML5 game",
@@ -1917,7 +1917,7 @@
   {
     "id": 85,
     "title": "Game 17",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2017",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 17 - Fun HTML5 game",
@@ -1939,7 +1939,7 @@
   {
     "id": 86,
     "title": "Game 18",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2018",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 18 - Fun HTML5 game",
@@ -1961,7 +1961,7 @@
   {
     "id": 87,
     "title": "Game 19",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2019",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 19 - Fun HTML5 game",
@@ -1983,7 +1983,7 @@
   {
     "id": 88,
     "title": "Game 20",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2020",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 20 - Fun HTML5 game",
@@ -2005,7 +2005,7 @@
   {
     "id": 89,
     "title": "Turbo Stars",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Turbo%20Stars",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Turbo Stars - Fun HTML5 game",
@@ -2027,7 +2027,7 @@
   {
     "id": 90,
     "title": "Mob control",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Mob%20control",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Mob control - Fun HTML5 game",
@@ -2049,7 +2049,7 @@
   {
     "id": 91,
     "title": "Pou",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Pou",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Pou - Fun HTML5 game",
@@ -2071,7 +2071,7 @@
   {
     "id": 92,
     "title": "Crossy Road",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Crossy%20Road",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Crossy Road - Fun HTML5 game",
@@ -2093,7 +2093,7 @@
   {
     "id": 93,
     "title": "Game 25",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2025",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 25 - Fun HTML5 game",
@@ -2115,7 +2115,7 @@
   {
     "id": 94,
     "title": "Game 26",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2026",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 26 - Fun HTML5 game",
@@ -2137,7 +2137,7 @@
   {
     "id": 95,
     "title": "Geometry Dash",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Geometry%20Dash",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Geometry Dash - Fun HTML5 game",
@@ -2159,7 +2159,7 @@
   {
     "id": 96,
     "title": "Play Basketball FRVR - Free Basketball Hoop Shooter",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Play%20Basketball%20FRVR%20-%20Free%20Basketball%20Hoop%20Shooter",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Play Basketball FRVR - Free Basketball Hoop Shooter - Fun HTML5 game",
@@ -2181,7 +2181,7 @@
   {
     "id": 97,
     "title": "Game 29",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2029",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 29 - Fun HTML5 game",
@@ -2203,7 +2203,7 @@
   {
     "id": 98,
     "title": "Bottle Jump 3D",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Bottle%20Jump%203D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Bottle Jump 3D - Fun HTML5 game",
@@ -2225,7 +2225,7 @@
   {
     "id": 99,
     "title": "Game 31",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2031",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 31 - Fun HTML5 game",
@@ -2247,7 +2247,7 @@
   {
     "id": 100,
     "title": "Dig Deep",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Dig%20Deep",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Dig Deep - Fun HTML5 game",
@@ -2269,7 +2269,7 @@
   {
     "id": 101,
     "title": "Retro Bowl",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Retro%20Bowl",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Retro Bowl - Fun HTML5 game",
@@ -2291,7 +2291,7 @@
   {
     "id": 102,
     "title": "Retro Bowl College",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Retro%20Bowl%20College",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Retro Bowl College - Fun HTML5 game",
@@ -2313,7 +2313,7 @@
   {
     "id": 103,
     "title": "Drive Mad",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Drive%20Mad",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Drive Mad - Fun HTML5 game",
@@ -2335,7 +2335,7 @@
   {
     "id": 104,
     "title": "Monster Tracks",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Monster%20Tracks",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Monster Tracks - Fun HTML5 game",
@@ -2357,7 +2357,7 @@
   {
     "id": 105,
     "title": "Gobble",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Gobble",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Gobble - Fun HTML5 game",
@@ -2379,7 +2379,7 @@
   {
     "id": 106,
     "title": "Five Nights at Freddy's 1",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%201",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's 1 - Fun HTML5 game",
@@ -2401,7 +2401,7 @@
   {
     "id": 107,
     "title": "Five Nights at Freddy's 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's 2 - Fun HTML5 game",
@@ -2423,7 +2423,7 @@
   {
     "id": 108,
     "title": "Five Nights at Freddy's 3",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%203",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's 3 - Fun HTML5 game",
@@ -2445,7 +2445,7 @@
   {
     "id": 109,
     "title": "Five Nights at Freddy's 4",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%204",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's 4 - Fun HTML5 game",
@@ -2467,7 +2467,7 @@
   {
     "id": 110,
     "title": "Game 42",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2042",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 42 - Fun HTML5 game",
@@ -2489,7 +2489,7 @@
   {
     "id": 111,
     "title": "Driven Wild! \ud83d\ude97\ud83c\udf34",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Driven%20Wild!%20\ud83d\ude97\ud83c\udf34",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Driven Wild! \ud83d\ude97\ud83c\udf34 - Fun HTML5 game",
@@ -2511,7 +2511,7 @@
   {
     "id": 112,
     "title": "Ragdoll Hit - Poki",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Ragdoll%20Hit%20-%20Poki",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Ragdoll Hit - Poki - Fun HTML5 game",
@@ -2533,7 +2533,7 @@
   {
     "id": 113,
     "title": "Game 45",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2045",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 45 - Fun HTML5 game",
@@ -2555,7 +2555,7 @@
   {
     "id": 114,
     "title": "Game 46",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2046",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 46 - Fun HTML5 game",
@@ -2577,7 +2577,7 @@
   {
     "id": 115,
     "title": "Vex 3",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%203",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex 3 - Fun HTML5 game",
@@ -2599,7 +2599,7 @@
   {
     "id": 116,
     "title": "Vex 3 Xmas",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%203%20Xmas",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex 3 Xmas - Fun HTML5 game",
@@ -2621,7 +2621,7 @@
   {
     "id": 117,
     "title": "Vex 4",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%204",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex 4 - Fun HTML5 game",
@@ -2643,7 +2643,7 @@
   {
     "id": 118,
     "title": "Vex 5",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%205",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex 5 - Fun HTML5 game",
@@ -2665,7 +2665,7 @@
   {
     "id": 119,
     "title": "Vex 6",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%206",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex 6 - Fun HTML5 game",
@@ -2687,7 +2687,7 @@
   {
     "id": 120,
     "title": "Vex 7",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%207",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex 7 - Fun HTML5 game",
@@ -2709,7 +2709,7 @@
   {
     "id": 121,
     "title": "Vex 8",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%208",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex 8 - Fun HTML5 game",
@@ -2731,7 +2731,7 @@
   {
     "id": 122,
     "title": "Vex Challenges",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%20Challenges",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex Challenges - Fun HTML5 game",
@@ -2753,7 +2753,7 @@
   {
     "id": 123,
     "title": "Vex X3M",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%20X3M",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex X3M - Fun HTML5 game",
@@ -2775,7 +2775,7 @@
   {
     "id": 124,
     "title": "Vex X3M 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Vex%20X3M%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Vex X3M 2 - Fun HTML5 game",
@@ -2797,7 +2797,7 @@
   {
     "id": 125,
     "title": "Monkey Mart",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Monkey%20Mart",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Monkey Mart - Fun HTML5 game",
@@ -2819,7 +2819,7 @@
   {
     "id": 126,
     "title": "Game 58",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2058",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 58 - Fun HTML5 game",
@@ -2841,7 +2841,7 @@
   {
     "id": 127,
     "title": "Game 59",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2059",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 59 - Fun HTML5 game",
@@ -2863,7 +2863,7 @@
   {
     "id": 128,
     "title": "Game 60",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2060",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 60 - Fun HTML5 game",
@@ -2885,7 +2885,7 @@
   {
     "id": 129,
     "title": "Game 61",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2061",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 61 - Fun HTML5 game",
@@ -2907,7 +2907,7 @@
   {
     "id": 130,
     "title": "Game 62",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2062",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 62 - Fun HTML5 game",
@@ -2929,7 +2929,7 @@
   {
     "id": 131,
     "title": "Game 63",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2063",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 63 - Fun HTML5 game",
@@ -2951,7 +2951,7 @@
   {
     "id": 132,
     "title": "Backrooms",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Backrooms",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Backrooms - Fun HTML5 game",
@@ -2973,7 +2973,7 @@
   {
     "id": 133,
     "title": "Baldi's Basics",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Baldi's%20Basics",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Baldi's Basics - Fun HTML5 game",
@@ -2995,7 +2995,7 @@
   {
     "id": 134,
     "title": "Basket Random",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Basket%20Random",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Basket Random - Fun HTML5 game",
@@ -3017,7 +3017,7 @@
   {
     "id": 135,
     "title": "Game 67",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2067",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 67 - Fun HTML5 game",
@@ -3039,7 +3039,7 @@
   {
     "id": 136,
     "title": "Game 68",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2068",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 68 - Fun HTML5 game",
@@ -3061,7 +3061,7 @@
   {
     "id": 137,
     "title": "Game 69",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2069",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 69 - Fun HTML5 game",
@@ -3083,7 +3083,7 @@
   {
     "id": 138,
     "title": "BitLife - Life Simulator",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=BitLife%20-%20Life%20Simulator",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play BitLife - Life Simulator - Fun HTML5 game",
@@ -3105,7 +3105,7 @@
   {
     "id": 139,
     "title": "Game 71",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2071",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 71 - Fun HTML5 game",
@@ -3127,7 +3127,7 @@
   {
     "id": 140,
     "title": "Game 72",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2072",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 72 - Fun HTML5 game",
@@ -3149,7 +3149,7 @@
   {
     "id": 141,
     "title": "Game 73",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2073",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 73 - Fun HTML5 game",
@@ -3171,7 +3171,7 @@
   {
     "id": 142,
     "title": "Game 74",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2074",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 74 - Fun HTML5 game",
@@ -3193,7 +3193,7 @@
   {
     "id": 143,
     "title": "Game 75",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2075",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 75 - Fun HTML5 game",
@@ -3215,7 +3215,7 @@
   {
     "id": 144,
     "title": "Bob The Robber 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Bob%20The%20Robber%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Bob The Robber 2 - Fun HTML5 game",
@@ -3237,7 +3237,7 @@
   {
     "id": 145,
     "title": "Boxing Random",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Boxing%20Random",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Boxing Random - Fun HTML5 game",
@@ -3259,7 +3259,7 @@
   {
     "id": 146,
     "title": "Game 78",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2078",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 78 - Fun HTML5 game",
@@ -3281,7 +3281,7 @@
   {
     "id": 147,
     "title": "Game 79",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2079",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 79 - Fun HTML5 game",
@@ -3303,7 +3303,7 @@
   {
     "id": 148,
     "title": "Game 80",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2080",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 80 - Fun HTML5 game",
@@ -3325,7 +3325,7 @@
   {
     "id": 149,
     "title": "Cluster Rush",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Cluster%20Rush",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Cluster Rush - Fun HTML5 game",
@@ -3347,7 +3347,7 @@
   {
     "id": 150,
     "title": "Game 82",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2082",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 82 - Fun HTML5 game",
@@ -3369,7 +3369,7 @@
   {
     "id": 151,
     "title": "Core Ball, Level 4",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Core%20Ball,%20Level%204",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Core Ball, Level 4 - Fun HTML5 game",
@@ -3391,7 +3391,7 @@
   {
     "id": 152,
     "title": "Game 84",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2084",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 84 - Fun HTML5 game",
@@ -3413,7 +3413,7 @@
   {
     "id": 153,
     "title": "Cut the Rope",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Cut%20the%20Rope",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Cut the Rope - Fun HTML5 game",
@@ -3435,7 +3435,7 @@
   {
     "id": 154,
     "title": "Game 86",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2086",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 86 - Fun HTML5 game",
@@ -3457,7 +3457,7 @@
   {
     "id": 155,
     "title": "EmulatorJS | Demo",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=EmulatorJS%20|%20Demo",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play EmulatorJS | Demo - Fun HTML5 game",
@@ -3479,7 +3479,7 @@
   {
     "id": 156,
     "title": "Fireboy & Watergirl 2 Light Temple",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Fireboy%20&%20Watergirl%202%20Light%20Temple",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Fireboy & Watergirl 2 Light Temple - Fun HTML5 game",
@@ -3501,7 +3501,7 @@
   {
     "id": 157,
     "title": "Fireboy & Watergirl 3 Ice Temple",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Fireboy%20&%20Watergirl%203%20Ice%20Temple",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Fireboy & Watergirl 3 Ice Temple - Fun HTML5 game",
@@ -3523,7 +3523,7 @@
   {
     "id": 158,
     "title": "Granny Original",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Granny%20Original",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Granny Original - Fun HTML5 game",
@@ -3545,7 +3545,7 @@
   {
     "id": 159,
     "title": "gunspin",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=gunspin",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play gunspin - Fun HTML5 game",
@@ -3567,7 +3567,7 @@
   {
     "id": 160,
     "title": "Highway Racer 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Highway%20Racer%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Highway Racer 2 - Fun HTML5 game",
@@ -3589,7 +3589,7 @@
   {
     "id": 161,
     "title": "Game 93",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2093",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 93 - Fun HTML5 game",
@@ -3611,7 +3611,7 @@
   {
     "id": 162,
     "title": "journey downhill",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=journey%20downhill",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play journey downhill - Fun HTML5 game",
@@ -3633,7 +3633,7 @@
   {
     "id": 163,
     "title": "Game 95",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2095",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 95 - Fun HTML5 game",
@@ -3655,7 +3655,7 @@
   {
     "id": 164,
     "title": "Game 96",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%2096",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 96 - Fun HTML5 game",
@@ -3677,7 +3677,7 @@
   {
     "id": 165,
     "title": "Moto X3M 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Moto%20X3M%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Moto X3M 2 - Fun HTML5 game",
@@ -3699,7 +3699,7 @@
   {
     "id": 166,
     "title": "Moto X3M 3",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Moto%20X3M%203",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Moto X3M 3 - Fun HTML5 game",
@@ -3721,7 +3721,7 @@
   {
     "id": 167,
     "title": "MotoX3M 6 Spooky Land",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=MotoX3M%206%20Spooky%20Land",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play MotoX3M 6 Spooky Land - Fun HTML5 game",
@@ -3743,7 +3743,7 @@
   {
     "id": 168,
     "title": "Game 100",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20100",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 100 - Fun HTML5 game",
@@ -3765,7 +3765,7 @@
   {
     "id": 169,
     "title": "Ninja vs EVILCORP",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Ninja%20vs%20EVILCORP",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Ninja vs EVILCORP - Fun HTML5 game",
@@ -3787,7 +3787,7 @@
   {
     "id": 170,
     "title": "Game 102",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20102",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 102 - Fun HTML5 game",
@@ -3809,7 +3809,7 @@
   {
     "id": 171,
     "title": "Game 103",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20103",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 103 - Fun HTML5 game",
@@ -3831,7 +3831,7 @@
   {
     "id": 172,
     "title": "Game 104",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20104",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 104 - Fun HTML5 game",
@@ -3853,7 +3853,7 @@
   {
     "id": 173,
     "title": "Game 105",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20105",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 105 - Fun HTML5 game",
@@ -3875,7 +3875,7 @@
   {
     "id": 174,
     "title": "Game 106",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20106",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 106 - Fun HTML5 game",
@@ -3897,7 +3897,7 @@
   {
     "id": 175,
     "title": "Game 107",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20107",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 107 - Fun HTML5 game",
@@ -3919,7 +3919,7 @@
   {
     "id": 176,
     "title": "Tiny Fishing 1",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Tiny%20Fishing%201",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Tiny Fishing 1 - Fun HTML5 game",
@@ -3941,7 +3941,7 @@
   {
     "id": 177,
     "title": "Game 109",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20109",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 109 - Fun HTML5 game",
@@ -3963,7 +3963,7 @@
   {
     "id": 178,
     "title": "Game 110",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20110",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 110 - Fun HTML5 game",
@@ -3985,7 +3985,7 @@
   {
     "id": 179,
     "title": "Game 111",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20111",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 111 - Fun HTML5 game",
@@ -4007,7 +4007,7 @@
   {
     "id": 180,
     "title": "Wordle",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Wordle",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Wordle - Fun HTML5 game",
@@ -4029,7 +4029,7 @@
   {
     "id": 181,
     "title": "Ruffle Player",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Ruffle%20Player",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Ruffle Player - Fun HTML5 game",
@@ -4051,7 +4051,7 @@
   {
     "id": 182,
     "title": "Game 114",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20114",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 114 - Fun HTML5 game",
@@ -4073,7 +4073,7 @@
   {
     "id": 183,
     "title": "Game 115",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20115",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 115 - Fun HTML5 game",
@@ -4095,7 +4095,7 @@
   {
     "id": 184,
     "title": "MX OffRoad Mountain Bike",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=MX%20OffRoad%20Mountain%20Bike",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play MX OffRoad Mountain Bike - Fun HTML5 game",
@@ -4117,7 +4117,7 @@
   {
     "id": 185,
     "title": "Space Waves",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Space%20Waves",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Space Waves - Fun HTML5 game",
@@ -4139,7 +4139,7 @@
   {
     "id": 186,
     "title": "Game 118",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20118",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 118 - Fun HTML5 game",
@@ -4161,7 +4161,7 @@
   {
     "id": 187,
     "title": "Game 119",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20119",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 119 - Fun HTML5 game",
@@ -4183,7 +4183,7 @@
   {
     "id": 188,
     "title": "Fortzone Battle Royale",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Fortzone%20Battle%20Royale",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Fortzone Battle Royale - Fun HTML5 game",
@@ -4205,7 +4205,7 @@
   {
     "id": 189,
     "title": "BrawlGuys.io",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=BrawlGuys.io",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play BrawlGuys.io - Fun HTML5 game",
@@ -4227,7 +4227,7 @@
   {
     "id": 190,
     "title": "Survival Race",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Survival%20Race",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Survival Race - Fun HTML5 game",
@@ -4249,7 +4249,7 @@
   {
     "id": 191,
     "title": "Game 123",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20123",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 123 - Fun HTML5 game",
@@ -4271,7 +4271,7 @@
   {
     "id": 192,
     "title": "Moto X3M Pool Party",
-    "category": "iframe",
+    "category": "sports",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Moto%20X3M%20Pool%20Party",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Moto X3M Pool Party - Fun HTML5 game",
@@ -4293,7 +4293,7 @@
   {
     "id": 193,
     "title": "Unity WebGL Player | Granny 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Granny%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Granny 2 - Fun HTML5 game",
@@ -4315,7 +4315,7 @@
   {
     "id": 194,
     "title": "Unity WebGL Player | Granny 3",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Granny%203",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Granny 3 - Fun HTML5 game",
@@ -4337,7 +4337,7 @@
   {
     "id": 195,
     "title": "Fashion Battle",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Fashion%20Battle",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Fashion Battle - Fun HTML5 game",
@@ -4359,7 +4359,7 @@
   {
     "id": 196,
     "title": "Game 128",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20128",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 128 - Fun HTML5 game",
@@ -4381,7 +4381,7 @@
   {
     "id": 197,
     "title": "Flappy Bird Multiplayer",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Flappy%20Bird%20Multiplayer",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Flappy Bird Multiplayer - Fun HTML5 game",
@@ -4403,7 +4403,7 @@
   {
     "id": 198,
     "title": "WebOsu 2.0!",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=WebOsu%202.0!",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play WebOsu 2.0! - Fun HTML5 game",
@@ -4425,7 +4425,7 @@
   {
     "id": 199,
     "title": "Subway Surfers: Barcelona",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Barcelona",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Barcelona - Fun HTML5 game",
@@ -4447,7 +4447,7 @@
   {
     "id": 200,
     "title": "Subway Surfers: Beijing",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Beijing",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Beijing - Fun HTML5 game",
@@ -4469,7 +4469,7 @@
   {
     "id": 201,
     "title": "Subway Surfers: Berlin",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Berlin",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Berlin - Fun HTML5 game",
@@ -4491,7 +4491,7 @@
   {
     "id": 202,
     "title": "Subway Surfers: Buenos Aires",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Buenos%20Aires",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Buenos Aires - Fun HTML5 game",
@@ -4513,7 +4513,7 @@
   {
     "id": 203,
     "title": "Subway Surfers: Havana",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Havana",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Havana - Fun HTML5 game",
@@ -4535,7 +4535,7 @@
   {
     "id": 204,
     "title": "Subway Surfers: Houston",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Houston",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Houston - Fun HTML5 game",
@@ -4557,7 +4557,7 @@
   {
     "id": 205,
     "title": "Subway Surfers: Iceland",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Iceland",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Iceland - Fun HTML5 game",
@@ -4579,7 +4579,7 @@
   {
     "id": 206,
     "title": "Subway Surfers: London",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20London",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: London - Fun HTML5 game",
@@ -4601,7 +4601,7 @@
   {
     "id": 207,
     "title": "Subway Surfers: Mexico",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Mexico",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Mexico - Fun HTML5 game",
@@ -4623,7 +4623,7 @@
   {
     "id": 208,
     "title": "Subway Surfers: Miami",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Miami",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Miami - Fun HTML5 game",
@@ -4645,7 +4645,7 @@
   {
     "id": 209,
     "title": "Subway Surfers: Monaco",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Monaco",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Monaco - Fun HTML5 game",
@@ -4667,7 +4667,7 @@
   {
     "id": 210,
     "title": "Subway Surfers: New Orleans",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20New%20Orleans",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: New Orleans - Fun HTML5 game",
@@ -4689,7 +4689,7 @@
   {
     "id": 211,
     "title": "Subway Surfers: St. Petersburg",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20St.%20Petersburg",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: St. Petersburg - Fun HTML5 game",
@@ -4711,7 +4711,7 @@
   {
     "id": 212,
     "title": "Subway Surfers: Winter Holiday",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Winter%20Holiday",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Winter Holiday - Fun HTML5 game",
@@ -4733,7 +4733,7 @@
   {
     "id": 213,
     "title": "Subway Surfers: Zurich",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Subway%20Surfers:%20Zurich",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Subway Surfers: Zurich - Fun HTML5 game",
@@ -4755,7 +4755,7 @@
   {
     "id": 214,
     "title": "8 Ball Billiards Classic",
-    "category": "iframe",
+    "category": "sports",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=8%20Ball%20Billiards%20Classic",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play 8 Ball Billiards Classic - Fun HTML5 game",
@@ -4777,7 +4777,7 @@
   {
     "id": 215,
     "title": "CoolGames",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=CoolGames",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play CoolGames - Fun HTML5 game",
@@ -4799,7 +4799,7 @@
   {
     "id": 216,
     "title": "Archery World Tour",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Archery%20World%20Tour",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Archery World Tour - Fun HTML5 game",
@@ -4821,7 +4821,7 @@
   {
     "id": 217,
     "title": "Ball Blast HTML5",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Ball%20Blast%20HTML5",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Ball Blast HTML5 - Fun HTML5 game",
@@ -4843,7 +4843,7 @@
   {
     "id": 218,
     "title": "Cannon Balls 3D",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Cannon%20Balls%203D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Cannon Balls 3D - Fun HTML5 game",
@@ -4865,7 +4865,7 @@
   {
     "id": 219,
     "title": "Chess Classic",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Chess%20Classic",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Chess Classic - Fun HTML5 game",
@@ -4887,7 +4887,7 @@
   {
     "id": 220,
     "title": "Game 152",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20152",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 152 - Fun HTML5 game",
@@ -4909,7 +4909,7 @@
   {
     "id": 221,
     "title": "Flappy Dunk",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Flappy%20Dunk",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Flappy Dunk - Fun HTML5 game",
@@ -4931,7 +4931,7 @@
   {
     "id": 222,
     "title": "ForkNSausage",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=ForkNSausage",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play ForkNSausage - Fun HTML5 game",
@@ -4953,7 +4953,7 @@
   {
     "id": 223,
     "title": "Guess Their Answer",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Guess%20Their%20Answer",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Guess Their Answer - Fun HTML5 game",
@@ -4975,7 +4975,7 @@
   {
     "id": 224,
     "title": "Harvest.io",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Harvest.io",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Harvest.io - Fun HTML5 game",
@@ -4997,7 +4997,7 @@
   {
     "id": 225,
     "title": "HCR Lite 1.0",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=HCR%20Lite%201.0",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play HCR Lite 1.0 - Fun HTML5 game",
@@ -5019,7 +5019,7 @@
   {
     "id": 226,
     "title": "Pac-Man",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Pac-Man",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Pac-Man - Fun HTML5 game",
@@ -5041,7 +5041,7 @@
   {
     "id": 227,
     "title": "Parking Rush",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Parking%20Rush",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Parking Rush - Fun HTML5 game",
@@ -5063,7 +5063,7 @@
   {
     "id": 228,
     "title": "Race Master",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Race%20Master",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Race Master - Fun HTML5 game",
@@ -5085,7 +5085,7 @@
   {
     "id": 229,
     "title": "state.io yt",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=state.io%20yt",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play state.io yt - Fun HTML5 game",
@@ -5107,7 +5107,7 @@
   {
     "id": 230,
     "title": "Tower Crash 3D",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Tower%20Crash%203D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Tower Crash 3D - Fun HTML5 game",
@@ -5129,7 +5129,7 @@
   {
     "id": 231,
     "title": "Youtube Playable",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Youtube%20Playable",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Youtube Playable - Fun HTML5 game",
@@ -5151,7 +5151,7 @@
   {
     "id": 232,
     "title": "CrazyCattle3D",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=CrazyCattle3D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play CrazyCattle3D - Fun HTML5 game",
@@ -5173,7 +5173,7 @@
   {
     "id": 233,
     "title": "Unity WebGL Player | CheeseChompers 3D",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20CheeseChompers%203D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | CheeseChompers 3D - Fun HTML5 game",
@@ -5195,7 +5195,7 @@
   {
     "id": 234,
     "title": "Unity WebGL Player | Bad Parenting 1",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Bad%20Parenting%201",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Bad Parenting 1 - Fun HTML5 game",
@@ -5217,7 +5217,7 @@
   {
     "id": 235,
     "title": "Blade Ball",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Blade%20Ball",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Blade Ball - Fun HTML5 game",
@@ -5239,7 +5239,7 @@
   {
     "id": 236,
     "title": "Game 168",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20168",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 168 - Fun HTML5 game",
@@ -5261,7 +5261,7 @@
   {
     "id": 237,
     "title": "Game 169",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20169",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 169 - Fun HTML5 game",
@@ -5283,7 +5283,7 @@
   {
     "id": 238,
     "title": "Big Tower Tiny Square 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Big%20Tower%20Tiny%20Square%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Big Tower Tiny Square 2 - Fun HTML5 game",
@@ -5305,7 +5305,7 @@
   {
     "id": 239,
     "title": "Candy Crush",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Candy%20Crush",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Candy Crush - Fun HTML5 game",
@@ -5327,7 +5327,7 @@
   {
     "id": 240,
     "title": "Melon Playground Game Files",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Melon%20Playground%20Game%20Files",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Melon Playground Game Files - Fun HTML5 game",
@@ -5349,7 +5349,7 @@
   {
     "id": 241,
     "title": "Game 173",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20173",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 173 - Fun HTML5 game",
@@ -5371,7 +5371,7 @@
   {
     "id": 242,
     "title": "Game 174",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20174",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 174 - Fun HTML5 game",
@@ -5393,7 +5393,7 @@
   {
     "id": 243,
     "title": "Game 175",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20175",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 175 - Fun HTML5 game",
@@ -5415,7 +5415,7 @@
   {
     "id": 244,
     "title": "Game 176",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20176",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 176 - Fun HTML5 game",
@@ -5437,7 +5437,7 @@
   {
     "id": 245,
     "title": "Run 3",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Run%203",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Run 3 - Fun HTML5 game",
@@ -5459,7 +5459,7 @@
   {
     "id": 246,
     "title": "Game 178",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20178",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 178 - Fun HTML5 game",
@@ -5481,7 +5481,7 @@
   {
     "id": 247,
     "title": "Soundboard",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Soundboard",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Soundboard - Fun HTML5 game",
@@ -5503,7 +5503,7 @@
   {
     "id": 248,
     "title": "n-gon",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=n-gon",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play n-gon - Fun HTML5 game",
@@ -5525,7 +5525,7 @@
   {
     "id": 249,
     "title": "Minecraft 1.8.8",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Minecraft%201.8.8",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Minecraft 1.8.8 - Fun HTML5 game",
@@ -5547,7 +5547,7 @@
   {
     "id": 250,
     "title": "Minecraft 1.12.2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Minecraft%201.12.2",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Minecraft 1.12.2 - Fun HTML5 game",
@@ -5569,7 +5569,7 @@
   {
     "id": 251,
     "title": "Minecraft Web Client",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Minecraft%20Web%20Client",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Minecraft Web Client - Fun HTML5 game",
@@ -5591,7 +5591,7 @@
   {
     "id": 252,
     "title": "UNDERTALE",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=UNDERTALE",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play UNDERTALE - Fun HTML5 game",
@@ -5613,7 +5613,7 @@
   {
     "id": 253,
     "title": "Five Nights at Freddy's Sister Location",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%20Sister%20Location",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's Sister Location - Fun HTML5 game",
@@ -5635,7 +5635,7 @@
   {
     "id": 254,
     "title": "Ragdoll Archers",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Ragdoll%20Archers",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Ragdoll Archers - Fun HTML5 game",
@@ -5657,7 +5657,7 @@
   {
     "id": 255,
     "title": "Game 187",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20187",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 187 - Fun HTML5 game",
@@ -5679,7 +5679,7 @@
   {
     "id": 256,
     "title": "Scrap Metal 3 Infernal Trap",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Scrap%20Metal%203%20Infernal%20Trap",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Scrap Metal 3 Infernal Trap - Fun HTML5 game",
@@ -5701,7 +5701,7 @@
   {
     "id": 257,
     "title": "Doki Doki Literature Club! (Ren'Py Mod)",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Doki%20Doki%20Literature%20Club!%20(Ren'Py%20Mod)",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Doki Doki Literature Club! (Ren'Py Mod) - Fun HTML5 game",
@@ -5723,7 +5723,7 @@
   {
     "id": 258,
     "title": "Five Nights at Freddy's World",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%20World",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's World - Fun HTML5 game",
@@ -5745,7 +5745,7 @@
   {
     "id": 259,
     "title": "Five Nights at Freddy's Pizzeria Simulator",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%20Pizzeria%20Simulator",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's Pizzeria Simulator - Fun HTML5 game",
@@ -5767,7 +5767,7 @@
   {
     "id": 260,
     "title": "Five Nights at Freddy's UCN",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%20UCN",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's UCN - Fun HTML5 game",
@@ -5789,7 +5789,7 @@
   {
     "id": 261,
     "title": "Do NOT Take This Cat Home",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Do%20NOT%20Take%20This%20Cat%20Home",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Do NOT Take This Cat Home - Fun HTML5 game",
@@ -5811,7 +5811,7 @@
   {
     "id": 262,
     "title": "Unity WebGL Player | People Playground",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20People%20Playground",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | People Playground - Fun HTML5 game",
@@ -5833,7 +5833,7 @@
   {
     "id": 263,
     "title": "Unity WebGL Player | R.E.P.O",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20R.E.P.O",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | R.E.P.O - Fun HTML5 game",
@@ -5855,7 +5855,7 @@
   {
     "id": 264,
     "title": "Unity WebGL Player | ULTRAKILL",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20ULTRAKILL",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | ULTRAKILL - Fun HTML5 game",
@@ -5877,7 +5877,7 @@
   {
     "id": 265,
     "title": "Elastic Face",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Elastic%20Face",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Elastic Face - Fun HTML5 game",
@@ -5899,7 +5899,7 @@
   {
     "id": 266,
     "title": "Unity WebGL Player | Slope Plus",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Slope%20Plus",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Slope Plus - Fun HTML5 game",
@@ -5921,7 +5921,7 @@
   {
     "id": 267,
     "title": "Time Shooter",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Time%20Shooter",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Time Shooter - Fun HTML5 game",
@@ -5943,7 +5943,7 @@
   {
     "id": 268,
     "title": "Time Shooter 2",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Time%20Shooter%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Time Shooter 2 - Fun HTML5 game",
@@ -5965,7 +5965,7 @@
   {
     "id": 269,
     "title": "Time Shooter 3 SWAT",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Time%20Shooter%203%20SWAT",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Time Shooter 3 SWAT - Fun HTML5 game",
@@ -5987,7 +5987,7 @@
   {
     "id": 270,
     "title": "Carrom Clash",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Carrom%20Clash",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Carrom Clash - Fun HTML5 game",
@@ -6009,7 +6009,7 @@
   {
     "id": 271,
     "title": "Doom",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Doom",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Doom - Fun HTML5 game",
@@ -6031,7 +6031,7 @@
   {
     "id": 272,
     "title": "Five Nights at Winston's",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Winston's",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Winston's - Fun HTML5 game",
@@ -6053,7 +6053,7 @@
   {
     "id": 273,
     "title": "Buckshot Roulette",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Buckshot%20Roulette",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Buckshot Roulette - Fun HTML5 game",
@@ -6075,7 +6075,7 @@
   {
     "id": 274,
     "title": "Tunnel Rush",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Tunnel%20Rush",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Tunnel Rush - Fun HTML5 game",
@@ -6097,7 +6097,7 @@
   {
     "id": 275,
     "title": "SnowBattle.io",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=SnowBattle.io",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play SnowBattle.io - Fun HTML5 game",
@@ -6119,7 +6119,7 @@
   {
     "id": 276,
     "title": "Rolly Vortex",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Rolly%20Vortex",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Rolly Vortex - Fun HTML5 game",
@@ -6141,7 +6141,7 @@
   {
     "id": 277,
     "title": "Draw the Hill",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Draw%20the%20Hill",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Draw the Hill - Fun HTML5 game",
@@ -6163,7 +6163,7 @@
   {
     "id": 278,
     "title": "Dragon Vs Bricks",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Dragon%20Vs%20Bricks",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Dragon Vs Bricks - Fun HTML5 game",
@@ -6185,7 +6185,7 @@
   {
     "id": 279,
     "title": "Death Run 3D",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Death%20Run%203D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Death Run 3D - Fun HTML5 game",
@@ -6207,7 +6207,7 @@
   {
     "id": 280,
     "title": "Cut the Rope",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Cut%20the%20Rope",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Cut the Rope - Fun HTML5 game",
@@ -6229,7 +6229,7 @@
   {
     "id": 281,
     "title": "Cut the Rope: Time Travel",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Cut%20the%20Rope:%20Time%20Travel",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Cut the Rope: Time Travel - Fun HTML5 game",
@@ -6251,7 +6251,7 @@
   {
     "id": 282,
     "title": "Cut the Rope: Holiday Gift",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Cut%20the%20Rope:%20Holiday%20Gift",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Cut the Rope: Holiday Gift - Fun HTML5 game",
@@ -6273,7 +6273,7 @@
   {
     "id": 283,
     "title": "Unity WebGL Player | OldCh2RippedTwo",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20OldCh2RippedTwo",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | OldCh2RippedTwo - Fun HTML5 game",
@@ -6295,7 +6295,7 @@
   {
     "id": 284,
     "title": "That's not my neighbor",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=That's%20not%20my%20neighbor",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play That's not my neighbor - Fun HTML5 game",
@@ -6317,7 +6317,7 @@
   {
     "id": 285,
     "title": "hotline miami",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=hotline%20miami",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play hotline miami - Fun HTML5 game",
@@ -6339,7 +6339,7 @@
   {
     "id": 286,
     "title": "Game 218",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20218",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 218 - Fun HTML5 game",
@@ -6361,7 +6361,7 @@
   {
     "id": 287,
     "title": "Game 219",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20219",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 219 - Fun HTML5 game",
@@ -6383,7 +6383,7 @@
   {
     "id": 288,
     "title": "Game 220",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20220",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 220 - Fun HTML5 game",
@@ -6405,7 +6405,7 @@
   {
     "id": 289,
     "title": "Game 221",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20221",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 221 - Fun HTML5 game",
@@ -6427,7 +6427,7 @@
   {
     "id": 290,
     "title": "Game 222",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20222",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 222 - Fun HTML5 game",
@@ -6449,7 +6449,7 @@
   {
     "id": 291,
     "title": "Game 223",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20223",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 223 - Fun HTML5 game",
@@ -6471,7 +6471,7 @@
   {
     "id": 292,
     "title": "Game 224",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20224",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 224 - Fun HTML5 game",
@@ -6493,7 +6493,7 @@
   {
     "id": 293,
     "title": "Game 225",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20225",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 225 - Fun HTML5 game",
@@ -6515,7 +6515,7 @@
   {
     "id": 294,
     "title": "Game 226",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20226",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 226 - Fun HTML5 game",
@@ -6537,7 +6537,7 @@
   {
     "id": 295,
     "title": "Game 227",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20227",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 227 - Fun HTML5 game",
@@ -6559,7 +6559,7 @@
   {
     "id": 296,
     "title": "Game 228",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20228",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 228 - Fun HTML5 game",
@@ -6581,7 +6581,7 @@
   {
     "id": 297,
     "title": "Game 229",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20229",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 229 - Fun HTML5 game",
@@ -6603,7 +6603,7 @@
   {
     "id": 298,
     "title": "Game 230",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20230",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 230 - Fun HTML5 game",
@@ -6625,7 +6625,7 @@
   {
     "id": 299,
     "title": "Game 231",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20231",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 231 - Fun HTML5 game",
@@ -6647,7 +6647,7 @@
   {
     "id": 300,
     "title": "Game 232",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20232",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 232 - Fun HTML5 game",
@@ -6669,7 +6669,7 @@
   {
     "id": 301,
     "title": "SUPERHOT",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=SUPERHOT",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play SUPERHOT - Fun HTML5 game",
@@ -6691,7 +6691,7 @@
   {
     "id": 302,
     "title": "Game 234",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20234",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 234 - Fun HTML5 game",
@@ -6713,7 +6713,7 @@
   {
     "id": 303,
     "title": "Game 235",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20235",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 235 - Fun HTML5 game",
@@ -6735,7 +6735,7 @@
   {
     "id": 304,
     "title": "Game 236",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20236",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 236 - Fun HTML5 game",
@@ -6757,7 +6757,7 @@
   {
     "id": 305,
     "title": "Game 237",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20237",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 237 - Fun HTML5 game",
@@ -6779,7 +6779,7 @@
   {
     "id": 306,
     "title": "Game 238",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20238",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 238 - Fun HTML5 game",
@@ -6801,7 +6801,7 @@
   {
     "id": 307,
     "title": "Game 239",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20239",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 239 - Fun HTML5 game",
@@ -6823,7 +6823,7 @@
   {
     "id": 308,
     "title": "Game 240",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20240",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 240 - Fun HTML5 game",
@@ -6845,7 +6845,7 @@
   {
     "id": 309,
     "title": "Game 241",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20241",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 241 - Fun HTML5 game",
@@ -6867,7 +6867,7 @@
   {
     "id": 310,
     "title": "Game 242",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20242",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 242 - Fun HTML5 game",
@@ -6889,7 +6889,7 @@
   {
     "id": 311,
     "title": "Game 243",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20243",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 243 - Fun HTML5 game",
@@ -6911,7 +6911,7 @@
   {
     "id": 312,
     "title": "Game 244",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20244",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 244 - Fun HTML5 game",
@@ -6933,7 +6933,7 @@
   {
     "id": 313,
     "title": "Game 245",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20245",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 245 - Fun HTML5 game",
@@ -6955,7 +6955,7 @@
   {
     "id": 314,
     "title": "Game 246",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20246",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 246 - Fun HTML5 game",
@@ -6977,7 +6977,7 @@
   {
     "id": 315,
     "title": "Game 247",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20247",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 247 - Fun HTML5 game",
@@ -6999,7 +6999,7 @@
   {
     "id": 316,
     "title": "Game 248",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20248",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 248 - Fun HTML5 game",
@@ -7021,7 +7021,7 @@
   {
     "id": 317,
     "title": "Game 249",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20249",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 249 - Fun HTML5 game",
@@ -7043,7 +7043,7 @@
   {
     "id": 318,
     "title": "Game 250",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20250",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 250 - Fun HTML5 game",
@@ -7065,7 +7065,7 @@
   {
     "id": 319,
     "title": "Game 251",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20251",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 251 - Fun HTML5 game",
@@ -7087,7 +7087,7 @@
   {
     "id": 320,
     "title": "Game 252",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20252",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 252 - Fun HTML5 game",
@@ -7109,7 +7109,7 @@
   {
     "id": 321,
     "title": "Game 253",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20253",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 253 - Fun HTML5 game",
@@ -7131,7 +7131,7 @@
   {
     "id": 322,
     "title": "Game 254",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20254",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 254 - Fun HTML5 game",
@@ -7153,7 +7153,7 @@
   {
     "id": 323,
     "title": "CrazyChicken3D",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=CrazyChicken3D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play CrazyChicken3D - Fun HTML5 game",
@@ -7175,7 +7175,7 @@
   {
     "id": 324,
     "title": "CrazyKitty3D",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=CrazyKitty3D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play CrazyKitty3D - Fun HTML5 game",
@@ -7197,7 +7197,7 @@
   {
     "id": 325,
     "title": "Game 257",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20257",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 257 - Fun HTML5 game",
@@ -7219,7 +7219,7 @@
   {
     "id": 326,
     "title": "ABaF",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=ABaF",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play ABaF - Fun HTML5 game",
@@ -7241,7 +7241,7 @@
   {
     "id": 327,
     "title": "Class of '09",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Class%20of%20'09",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Class of '09 - Fun HTML5 game",
@@ -7263,7 +7263,7 @@
   {
     "id": 328,
     "title": "Unity WebGL Player | RERUN",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20RERUN",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | RERUN - Fun HTML5 game",
@@ -7285,7 +7285,7 @@
   {
     "id": 329,
     "title": "Fruit Ninja",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Fruit%20Ninja",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Fruit Ninja - Fun HTML5 game",
@@ -7307,7 +7307,7 @@
   {
     "id": 330,
     "title": "Xash",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Xash",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Xash - Fun HTML5 game",
@@ -7329,7 +7329,7 @@
   {
     "id": 331,
     "title": "Quake III Arena",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Quake%20III%20Arena",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Quake III Arena - Fun HTML5 game",
@@ -7351,7 +7351,7 @@
   {
     "id": 332,
     "title": "Escape Road",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Escape%20Road",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Escape Road - Fun HTML5 game",
@@ -7373,7 +7373,7 @@
   {
     "id": 333,
     "title": "Escape-Road-2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Escape-Road-2",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Escape-Road-2 - Fun HTML5 game",
@@ -7395,7 +7395,7 @@
   {
     "id": 334,
     "title": "Unity WebGL Player | Speed Stars",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Speed%20Stars",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Speed Stars - Fun HTML5 game",
@@ -7417,7 +7417,7 @@
   {
     "id": 335,
     "title": "Pizza Tower 1.1.0 Web Port",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Pizza%20Tower%201.1.0%20Web%20Port",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Pizza Tower 1.1.0 Web Port - Fun HTML5 game",
@@ -7439,7 +7439,7 @@
   {
     "id": 336,
     "title": "Game 268",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20268",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 268 - Fun HTML5 game",
@@ -7461,7 +7461,7 @@
   {
     "id": 337,
     "title": "Bad Ice Cream",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Bad%20Ice%20Cream",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Bad Ice Cream - Fun HTML5 game",
@@ -7483,7 +7483,7 @@
   {
     "id": 338,
     "title": "Bad Ice Cream 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Bad%20Ice%20Cream%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Bad Ice Cream 2 - Fun HTML5 game",
@@ -7505,7 +7505,7 @@
   {
     "id": 339,
     "title": "Bad Ice Cream 3",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Bad%20Ice%20Cream%203",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Bad Ice Cream 3 - Fun HTML5 game",
@@ -7527,7 +7527,7 @@
   {
     "id": 340,
     "title": "Basketball Stars",
-    "category": "iframe",
+    "category": "sports",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Basketball%20Stars",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Basketball Stars - Fun HTML5 game",
@@ -7549,7 +7549,7 @@
   {
     "id": 341,
     "title": "Blockpost",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Blockpost",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Blockpost - Fun HTML5 game",
@@ -7571,7 +7571,7 @@
   {
     "id": 342,
     "title": "circloO",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=circloO",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play circloO - Fun HTML5 game",
@@ -7593,7 +7593,7 @@
   {
     "id": 343,
     "title": "circloO 2 Unblocked - ubg235 Poki",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=circloO%202%20Unblocked%20-%20ubg235%20Poki",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play circloO 2 Unblocked - ubg235 Poki - Fun HTML5 game",
@@ -7615,7 +7615,7 @@
   {
     "id": 344,
     "title": "Drift Boss",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Drift%20Boss",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Drift Boss - Fun HTML5 game",
@@ -7637,7 +7637,7 @@
   {
     "id": 345,
     "title": "Evil Glitch",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Evil%20Glitch",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Evil Glitch - Fun HTML5 game",
@@ -7659,7 +7659,7 @@
   {
     "id": 346,
     "title": "Madalin Stunt Cars 2",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Madalin%20Stunt%20Cars%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Madalin Stunt Cars 2 - Fun HTML5 game",
@@ -7681,7 +7681,7 @@
   {
     "id": 347,
     "title": "Madalin Stunt Cars 3",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Madalin%20Stunt%20Cars%203",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Madalin Stunt Cars 3 - Fun HTML5 game",
@@ -7703,7 +7703,7 @@
   {
     "id": 348,
     "title": "Papery Planes",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Papery%20Planes",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Papery Planes - Fun HTML5 game",
@@ -7725,7 +7725,7 @@
   {
     "id": 349,
     "title": "Pixel Gun Survival",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Pixel%20Gun%20Survival",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Pixel Gun Survival - Fun HTML5 game",
@@ -7747,7 +7747,7 @@
   {
     "id": 350,
     "title": "Protektor",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Protektor",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Protektor - Fun HTML5 game",
@@ -7769,7 +7769,7 @@
   {
     "id": 351,
     "title": "Rooftop Snipers",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Rooftop%20Snipers",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Rooftop Snipers - Fun HTML5 game",
@@ -7791,7 +7791,7 @@
   {
     "id": 352,
     "title": "Knights Arena",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Knights%20Arena",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Knights Arena - Fun HTML5 game",
@@ -7813,7 +7813,7 @@
   {
     "id": 353,
     "title": "Basket Bros",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Basket%20Bros",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Basket Bros - Fun HTML5 game",
@@ -7835,7 +7835,7 @@
   {
     "id": 354,
     "title": "Endoparasitic",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Endoparasitic",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Endoparasitic - Fun HTML5 game",
@@ -7857,7 +7857,7 @@
   {
     "id": 355,
     "title": "Game 287",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20287",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 287 - Fun HTML5 game",
@@ -7879,7 +7879,7 @@
   {
     "id": 356,
     "title": "Game 288",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20288",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 288 - Fun HTML5 game",
@@ -7901,7 +7901,7 @@
   {
     "id": 357,
     "title": "Game 289",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20289",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 289 - Fun HTML5 game",
@@ -7923,7 +7923,7 @@
   {
     "id": 358,
     "title": "Game 290",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20290",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 290 - Fun HTML5 game",
@@ -7945,7 +7945,7 @@
   {
     "id": 359,
     "title": "Game 291",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20291",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 291 - Fun HTML5 game",
@@ -7967,7 +7967,7 @@
   {
     "id": 360,
     "title": "Game 292",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20292",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 292 - Fun HTML5 game",
@@ -7989,7 +7989,7 @@
   {
     "id": 361,
     "title": "Game 293",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20293",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 293 - Fun HTML5 game",
@@ -8011,7 +8011,7 @@
   {
     "id": 362,
     "title": "Idle Dice",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Idle%20Dice",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Idle Dice - Fun HTML5 game",
@@ -8033,7 +8033,7 @@
   {
     "id": 363,
     "title": "Game 295",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20295",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 295 - Fun HTML5 game",
@@ -8055,7 +8055,7 @@
   {
     "id": 364,
     "title": "Play!.js",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Play!.js",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Play!.js - Fun HTML5 game",
@@ -8077,7 +8077,7 @@
   {
     "id": 365,
     "title": "Minecraft 1.5.2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Minecraft%201.5.2",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Minecraft 1.5.2 - Fun HTML5 game",
@@ -8099,7 +8099,7 @@
   {
     "id": 366,
     "title": "Minecraft Alpha 1.2.6",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Minecraft%20Alpha%201.2.6",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Minecraft Alpha 1.2.6 - Fun HTML5 game",
@@ -8121,7 +8121,7 @@
   {
     "id": 367,
     "title": "Minecraft b1.3",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Minecraft%20b1.3",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Minecraft b1.3 - Fun HTML5 game",
@@ -8143,7 +8143,7 @@
   {
     "id": 368,
     "title": "Minecraft Beta 1.7.3",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Minecraft%20Beta%201.7.3",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Minecraft Beta 1.7.3 - Fun HTML5 game",
@@ -8165,7 +8165,7 @@
   {
     "id": 369,
     "title": "Minecraft Indev",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Minecraft%20Indev",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Minecraft Indev - Fun HTML5 game",
@@ -8187,7 +8187,7 @@
   {
     "id": 370,
     "title": "Little Runmo - The Game 1.3",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Little%20Runmo%20-%20The%20Game%201.3",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Little Runmo - The Game 1.3 - Fun HTML5 game",
@@ -8209,7 +8209,7 @@
   {
     "id": 371,
     "title": "Territorial.io",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Territorial.io",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Territorial.io - Fun HTML5 game",
@@ -8231,7 +8231,7 @@
   {
     "id": 372,
     "title": "Game 304",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20304",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 304 - Fun HTML5 game",
@@ -8253,7 +8253,7 @@
   {
     "id": 373,
     "title": "Game 305",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20305",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 305 - Fun HTML5 game",
@@ -8275,7 +8275,7 @@
   {
     "id": 374,
     "title": "Shipo - v10.1",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Shipo%20-%20v10.1",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Shipo - v10.1 - Fun HTML5 game",
@@ -8297,7 +8297,7 @@
   {
     "id": 375,
     "title": "Rainbow Obby v0.3x",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Rainbow%20Obby%20v0.3x",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Rainbow Obby v0.3x - Fun HTML5 game",
@@ -8319,7 +8319,7 @@
   {
     "id": 376,
     "title": "NZ: Portable",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=NZ:%20Portable",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play NZ: Portable - Fun HTML5 game",
@@ -8341,7 +8341,7 @@
   {
     "id": 377,
     "title": "Sandboxels - Experiment with Pixels",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Sandboxels%20-%20Experiment%20with%20Pixels",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Sandboxels - Experiment with Pixels - Fun HTML5 game",
@@ -8363,7 +8363,7 @@
   {
     "id": 378,
     "title": "Dreadhead Parkour",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Dreadhead%20Parkour",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Dreadhead Parkour - Fun HTML5 game",
@@ -8385,7 +8385,7 @@
   {
     "id": 379,
     "title": "SANDTRIS",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=SANDTRIS",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play SANDTRIS - Fun HTML5 game",
@@ -8407,7 +8407,7 @@
   {
     "id": 380,
     "title": "BlackJack Game Online",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=BlackJack%20Game%20Online",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play BlackJack Game Online - Fun HTML5 game",
@@ -8429,7 +8429,7 @@
   {
     "id": 381,
     "title": "Game 313",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20313",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 313 - Fun HTML5 game",
@@ -8451,7 +8451,7 @@
   {
     "id": 382,
     "title": "Game 314",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20314",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 314 - Fun HTML5 game",
@@ -8473,7 +8473,7 @@
   {
     "id": 383,
     "title": "Jelly Mario",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Jelly%20Mario",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Jelly Mario - Fun HTML5 game",
@@ -8495,7 +8495,7 @@
   {
     "id": 384,
     "title": "Angry Birds Chrome",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Angry%20Birds%20Chrome",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Angry Birds Chrome - Fun HTML5 game",
@@ -8517,7 +8517,7 @@
   {
     "id": 385,
     "title": "sandspiel",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=sandspiel",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play sandspiel - Fun HTML5 game",
@@ -8539,7 +8539,7 @@
   {
     "id": 386,
     "title": "Unity Web Player | Roulette",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20Web%20Player%20|%20Roulette",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity Web Player | Roulette - Fun HTML5 game",
@@ -8561,7 +8561,7 @@
   {
     "id": 387,
     "title": "Game 319",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20319",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 319 - Fun HTML5 game",
@@ -8583,7 +8583,7 @@
   {
     "id": 388,
     "title": "3D Bowling",
-    "category": "iframe",
+    "category": "sports",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=3D%20Bowling",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play 3D Bowling - Fun HTML5 game",
@@ -8605,7 +8605,7 @@
   {
     "id": 389,
     "title": "Game 321",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20321",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 321 - Fun HTML5 game",
@@ -8627,7 +8627,7 @@
   {
     "id": 390,
     "title": "Sushi Roll",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Sushi%20Roll",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Sushi Roll - Fun HTML5 game",
@@ -8649,7 +8649,7 @@
   {
     "id": 391,
     "title": "Game 323",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20323",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 323 - Fun HTML5 game",
@@ -8671,7 +8671,7 @@
   {
     "id": 392,
     "title": "Maze Speedrun",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Maze%20Speedrun",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Maze Speedrun - Fun HTML5 game",
@@ -8693,7 +8693,7 @@
   {
     "id": 393,
     "title": "Kitchen Bazar",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Kitchen%20Bazar",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Kitchen Bazar - Fun HTML5 game",
@@ -8715,7 +8715,7 @@
   {
     "id": 394,
     "title": "Game 326",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20326",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 326 - Fun HTML5 game",
@@ -8737,7 +8737,7 @@
   {
     "id": 395,
     "title": "Cocos Creator | Slimes mobile main",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Cocos%20Creator%20|%20Slimes%20mobile%20main",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Cocos Creator | Slimes mobile main - Fun HTML5 game",
@@ -8759,7 +8759,7 @@
   {
     "id": 396,
     "title": "Om Nom Run",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Om%20Nom%20Run",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Om Nom Run - Fun HTML5 game",
@@ -8781,7 +8781,7 @@
   {
     "id": 397,
     "title": "Tiletopia",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Tiletopia",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Tiletopia - Fun HTML5 game",
@@ -8803,7 +8803,7 @@
   {
     "id": 398,
     "title": "Bit Planes",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Bit%20Planes",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Bit Planes - Fun HTML5 game",
@@ -8825,7 +8825,7 @@
   {
     "id": 399,
     "title": "Crazy Cars! Unblocked",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Crazy%20Cars!%20Unblocked",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Crazy Cars! Unblocked - Fun HTML5 game",
@@ -8847,7 +8847,7 @@
   {
     "id": 400,
     "title": "Going Balls",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Going%20Balls",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Going Balls - Fun HTML5 game",
@@ -8869,7 +8869,7 @@
   {
     "id": 401,
     "title": "Game 333",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20333",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 333 - Fun HTML5 game",
@@ -8891,7 +8891,7 @@
   {
     "id": 402,
     "title": "Game 334",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20334",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 334 - Fun HTML5 game",
@@ -8913,7 +8913,7 @@
   {
     "id": 403,
     "title": "Game 335",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20335",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 335 - Fun HTML5 game",
@@ -8935,7 +8935,7 @@
   {
     "id": 404,
     "title": "Game 336",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20336",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 336 - Fun HTML5 game",
@@ -8957,7 +8957,7 @@
   {
     "id": 405,
     "title": "Game 337",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20337",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 337 - Fun HTML5 game",
@@ -8979,7 +8979,7 @@
   {
     "id": 406,
     "title": "Game 338",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20338",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 338 - Fun HTML5 game",
@@ -9001,7 +9001,7 @@
   {
     "id": 407,
     "title": "Game 339",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20339",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 339 - Fun HTML5 game",
@@ -9023,7 +9023,7 @@
   {
     "id": 408,
     "title": "Game 340",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20340",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 340 - Fun HTML5 game",
@@ -9045,7 +9045,7 @@
   {
     "id": 409,
     "title": "Game 341",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20341",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 341 - Fun HTML5 game",
@@ -9067,7 +9067,7 @@
   {
     "id": 410,
     "title": "Game 342",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20342",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 342 - Fun HTML5 game",
@@ -9089,7 +9089,7 @@
   {
     "id": 411,
     "title": "Game 343",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20343",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 343 - Fun HTML5 game",
@@ -9111,7 +9111,7 @@
   {
     "id": 412,
     "title": "Game 344",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20344",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 344 - Fun HTML5 game",
@@ -9133,7 +9133,7 @@
   {
     "id": 413,
     "title": "Game 345",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20345",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 345 - Fun HTML5 game",
@@ -9155,7 +9155,7 @@
   {
     "id": 414,
     "title": "Unity WebGL Player | Sort the Court!",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Sort%20the%20Court!",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Sort the Court! - Fun HTML5 game",
@@ -9177,7 +9177,7 @@
   {
     "id": 415,
     "title": "Unity WebGL Player | SpiderDoll",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20SpiderDoll",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | SpiderDoll - Fun HTML5 game",
@@ -9199,7 +9199,7 @@
   {
     "id": 416,
     "title": "Game 348",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20348",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 348 - Fun HTML5 game",
@@ -9221,7 +9221,7 @@
   {
     "id": 417,
     "title": "Game 349",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20349",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 349 - Fun HTML5 game",
@@ -9243,7 +9243,7 @@
   {
     "id": 418,
     "title": "Game 350",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20350",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 350 - Fun HTML5 game",
@@ -9265,7 +9265,7 @@
   {
     "id": 419,
     "title": "happy sheepies",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=happy%20sheepies",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play happy sheepies - Fun HTML5 game",
@@ -9287,7 +9287,7 @@
   {
     "id": 420,
     "title": "DON'T YOU LECTURE ME WITH YOUR THIRTY DOLLAR WEBSITE",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=DON'T%20YOU%20LECTURE%20ME%20WITH%20YOUR%20THIRTY%20DOLLAR%20WEBSITE",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play DON'T YOU LECTURE ME WITH YOUR THIRTY DOLLAR WEBSITE - Fun HTML5 game",
@@ -9309,7 +9309,7 @@
   {
     "id": 421,
     "title": "Blumgi Rocket",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Blumgi%20Rocket",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Blumgi Rocket - Fun HTML5 game",
@@ -9331,7 +9331,7 @@
   {
     "id": 422,
     "title": "Unity WebGL Player | AdVenture Capitalist!",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20AdVenture%20Capitalist!",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | AdVenture Capitalist! - Fun HTML5 game",
@@ -9353,7 +9353,7 @@
   {
     "id": 423,
     "title": "Dadish 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Dadish%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Dadish 2 - Fun HTML5 game",
@@ -9375,7 +9375,7 @@
   {
     "id": 424,
     "title": "Dadish 3",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Dadish%203",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Dadish 3 - Fun HTML5 game",
@@ -9397,7 +9397,7 @@
   {
     "id": 425,
     "title": "Dadish",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Dadish",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Dadish - Fun HTML5 game",
@@ -9419,7 +9419,7 @@
   {
     "id": 426,
     "title": "Game 358",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20358",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 358 - Fun HTML5 game",
@@ -9441,7 +9441,7 @@
   {
     "id": 427,
     "title": "Game 359",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20359",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 359 - Fun HTML5 game",
@@ -9463,7 +9463,7 @@
   {
     "id": 428,
     "title": "EvoWars.io",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=EvoWars.io",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play EvoWars.io - Fun HTML5 game",
@@ -9485,7 +9485,7 @@
   {
     "id": 429,
     "title": "Google Feud",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Google%20Feud",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Google Feud - Fun HTML5 game",
@@ -9507,7 +9507,7 @@
   {
     "id": 430,
     "title": "Idle breakout",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Idle%20breakout",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Idle breakout - Fun HTML5 game",
@@ -9529,7 +9529,7 @@
   {
     "id": 431,
     "title": "Idle Lumber Inc",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Idle%20Lumber%20Inc",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Idle Lumber Inc - Fun HTML5 game",
@@ -9551,7 +9551,7 @@
   {
     "id": 432,
     "title": "Idle Mining Empire Unblocked - ClassRoom6x",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Idle%20Mining%20Empire%20Unblocked%20-%20ClassRoom6x",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Idle Mining Empire Unblocked - ClassRoom6x - Fun HTML5 game",
@@ -9573,7 +9573,7 @@
   {
     "id": 433,
     "title": "Just Fall",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Just%20Fall",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Just Fall - Fun HTML5 game",
@@ -9595,7 +9595,7 @@
   {
     "id": 434,
     "title": "Merge Harvest",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Merge%20Harvest",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Merge Harvest - Fun HTML5 game",
@@ -9617,7 +9617,7 @@
   {
     "id": 435,
     "title": "Parking Fury 3D",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Parking%20Fury%203D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Parking Fury 3D - Fun HTML5 game",
@@ -9639,7 +9639,7 @@
   {
     "id": 436,
     "title": "Slope 2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Slope%202",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Slope 2 - Fun HTML5 game",
@@ -9661,7 +9661,7 @@
   {
     "id": 437,
     "title": "Game 369",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20369",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 369 - Fun HTML5 game",
@@ -9683,7 +9683,7 @@
   {
     "id": 438,
     "title": "Smash Karts",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Smash%20Karts",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Smash Karts - Fun HTML5 game",
@@ -9705,7 +9705,7 @@
   {
     "id": 439,
     "title": "Stickman Fight Ragdoll",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Stickman%20Fight%20Ragdoll",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Stickman Fight Ragdoll - Fun HTML5 game",
@@ -9727,7 +9727,7 @@
   {
     "id": 440,
     "title": "Stickman Boost",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Stickman%20Boost",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Stickman Boost - Fun HTML5 game",
@@ -9749,7 +9749,7 @@
   {
     "id": 441,
     "title": "Stickman Climb",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Stickman%20Climb",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Stickman Climb - Fun HTML5 game",
@@ -9771,7 +9771,7 @@
   {
     "id": 442,
     "title": "Super Stickman Golf",
-    "category": "iframe",
+    "category": "sports",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Super%20Stickman%20Golf",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Super Stickman Golf - Fun HTML5 game",
@@ -9793,7 +9793,7 @@
   {
     "id": 443,
     "title": "Game",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game - Fun HTML5 game",
@@ -9815,7 +9815,7 @@
   {
     "id": 444,
     "title": "Game 376",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20376",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 376 - Fun HTML5 game",
@@ -9837,7 +9837,7 @@
   {
     "id": 445,
     "title": "Game 377",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20377",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 377 - Fun HTML5 game",
@@ -9859,7 +9859,7 @@
   {
     "id": 446,
     "title": "Game 378",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20378",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 378 - Fun HTML5 game",
@@ -9881,7 +9881,7 @@
   {
     "id": 447,
     "title": "Game 379",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20379",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 379 - Fun HTML5 game",
@@ -9903,7 +9903,7 @@
   {
     "id": 448,
     "title": "countrydefense3d",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=countrydefense3d",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play countrydefense3d - Fun HTML5 game",
@@ -9925,7 +9925,7 @@
   {
     "id": 449,
     "title": "ClothingShop",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=ClothingShop",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play ClothingShop - Fun HTML5 game",
@@ -9947,7 +9947,7 @@
   {
     "id": 450,
     "title": "Runner Template",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Runner%20Template",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Runner Template - Fun HTML5 game",
@@ -9969,7 +9969,7 @@
   {
     "id": 451,
     "title": "Game 383",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20383",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 383 - Fun HTML5 game",
@@ -9991,7 +9991,7 @@
   {
     "id": 452,
     "title": "Runner Template",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Runner%20Template",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Runner Template - Fun HTML5 game",
@@ -10013,7 +10013,7 @@
   {
     "id": 453,
     "title": "Game 385",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20385",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 385 - Fun HTML5 game",
@@ -10035,7 +10035,7 @@
   {
     "id": 454,
     "title": "Game 386",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20386",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 386 - Fun HTML5 game",
@@ -10057,7 +10057,7 @@
   {
     "id": 455,
     "title": "DrawJoust",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=DrawJoust",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play DrawJoust - Fun HTML5 game",
@@ -10079,7 +10079,7 @@
   {
     "id": 456,
     "title": "Game 388",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20388",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 388 - Fun HTML5 game",
@@ -10101,7 +10101,7 @@
   {
     "id": 457,
     "title": "ElementalMasters",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=ElementalMasters",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play ElementalMasters - Fun HTML5 game",
@@ -10123,7 +10123,7 @@
   {
     "id": 458,
     "title": "My Fitness Club",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=My%20Fitness%20Club",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play My Fitness Club - Fun HTML5 game",
@@ -10145,7 +10145,7 @@
   {
     "id": 459,
     "title": "Game 391",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20391",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 391 - Fun HTML5 game",
@@ -10167,7 +10167,7 @@
   {
     "id": 460,
     "title": "Game 392",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20392",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 392 - Fun HTML5 game",
@@ -10189,7 +10189,7 @@
   {
     "id": 461,
     "title": "Game 393",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20393",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 393 - Fun HTML5 game",
@@ -10211,7 +10211,7 @@
   {
     "id": 462,
     "title": "Game 394",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20394",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 394 - Fun HTML5 game",
@@ -10233,7 +10233,7 @@
   {
     "id": 463,
     "title": "GunBuild",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=GunBuild",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play GunBuild - Fun HTML5 game",
@@ -10255,7 +10255,7 @@
   {
     "id": 464,
     "title": "Game 396",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20396",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 396 - Fun HTML5 game",
@@ -10277,7 +10277,7 @@
   {
     "id": 465,
     "title": "Game 397",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20397",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 397 - Fun HTML5 game",
@@ -10299,7 +10299,7 @@
   {
     "id": 466,
     "title": "Game 398",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20398",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 398 - Fun HTML5 game",
@@ -10321,7 +10321,7 @@
   {
     "id": 467,
     "title": "Game 399",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20399",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 399 - Fun HTML5 game",
@@ -10343,7 +10343,7 @@
   {
     "id": 468,
     "title": "Game 400",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20400",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 400 - Fun HTML5 game",
@@ -10365,7 +10365,7 @@
   {
     "id": 469,
     "title": "Game 401",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20401",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 401 - Fun HTML5 game",
@@ -10387,7 +10387,7 @@
   {
     "id": 470,
     "title": "Unity WebGL Player | Funny Puzzles",
-    "category": "iframe",
+    "category": "puzzle",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Funny%20Puzzles",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Funny Puzzles - Fun HTML5 game",
@@ -10409,7 +10409,7 @@
   {
     "id": 471,
     "title": "Game 403",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20403",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 403 - Fun HTML5 game",
@@ -10431,7 +10431,7 @@
   {
     "id": 472,
     "title": "Game 404",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20404",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 404 - Fun HTML5 game",
@@ -10453,7 +10453,7 @@
   {
     "id": 473,
     "title": "Game 405",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20405",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 405 - Fun HTML5 game",
@@ -10475,7 +10475,7 @@
   {
     "id": 474,
     "title": "Supermarket 3D",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Supermarket%203D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Supermarket 3D - Fun HTML5 game",
@@ -10497,7 +10497,7 @@
   {
     "id": 475,
     "title": "Game 407",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20407",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 407 - Fun HTML5 game",
@@ -10519,7 +10519,7 @@
   {
     "id": 476,
     "title": "Telekinesis Master",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Telekinesis%20Master",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Telekinesis Master - Fun HTML5 game",
@@ -10541,7 +10541,7 @@
   {
     "id": 477,
     "title": "Telekinesis Quest",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Telekinesis%20Quest",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Telekinesis Quest - Fun HTML5 game",
@@ -10563,7 +10563,7 @@
   {
     "id": 478,
     "title": "Telekinesis Car 3D",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Telekinesis%20Car%203D",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Telekinesis Car 3D - Fun HTML5 game",
@@ -10585,7 +10585,7 @@
   {
     "id": 479,
     "title": "Force Race",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Force%20Race",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Force Race - Fun HTML5 game",
@@ -10607,7 +10607,7 @@
   {
     "id": 480,
     "title": "Game 412",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20412",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 412 - Fun HTML5 game",
@@ -10629,7 +10629,7 @@
   {
     "id": 481,
     "title": "Tug of War",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Tug%20of%20War",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Tug of War - Fun HTML5 game",
@@ -10651,7 +10651,7 @@
   {
     "id": 482,
     "title": "Runner Template",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Runner%20Template",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Runner Template - Fun HTML5 game",
@@ -10673,7 +10673,7 @@
   {
     "id": 483,
     "title": "Game 415",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20415",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 415 - Fun HTML5 game",
@@ -10695,7 +10695,7 @@
   {
     "id": 484,
     "title": "Game 416",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20416",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 416 - Fun HTML5 game",
@@ -10717,7 +10717,7 @@
   {
     "id": 485,
     "title": "Game 417",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20417",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 417 - Fun HTML5 game",
@@ -10739,7 +10739,7 @@
   {
     "id": 486,
     "title": "Game 418",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20418",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 418 - Fun HTML5 game",
@@ -10761,7 +10761,7 @@
   {
     "id": 487,
     "title": "Weapon Upgrade Rush",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Weapon%20Upgrade%20Rush",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Weapon Upgrade Rush - Fun HTML5 game",
@@ -10783,7 +10783,7 @@
   {
     "id": 488,
     "title": "wheel-scale",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=wheel-scale",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play wheel-scale - Fun HTML5 game",
@@ -10805,7 +10805,7 @@
   {
     "id": 489,
     "title": "RunRich",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=RunRich",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play RunRich - Fun HTML5 game",
@@ -10827,7 +10827,7 @@
   {
     "id": 490,
     "title": "HighHeels",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=HighHeels",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play HighHeels - Fun HTML5 game",
@@ -10849,7 +10849,7 @@
   {
     "id": 491,
     "title": "autumn_webfishing_main",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=autumn_webfishing_main",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play autumn_webfishing_main - Fun HTML5 game",
@@ -10871,7 +10871,7 @@
   {
     "id": 492,
     "title": "BFDI: Branches",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=BFDI:%20Branches",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play BFDI: Branches - Fun HTML5 game",
@@ -10893,7 +10893,7 @@
   {
     "id": 493,
     "title": "Game 425",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20425",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 425 - Fun HTML5 game",
@@ -10915,7 +10915,7 @@
   {
     "id": 494,
     "title": "Andy's Apple Farm",
-    "category": "iframe",
+    "category": "strategy",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Andy's%20Apple%20Farm",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Andy's Apple Farm - Fun HTML5 game",
@@ -10937,7 +10937,7 @@
   {
     "id": 495,
     "title": "OMORI",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=OMORI",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play OMORI - Fun HTML5 game",
@@ -10959,7 +10959,7 @@
   {
     "id": 496,
     "title": "Five Nights at Freddy's 4 Halloween",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Five%20Nights%20at%20Freddy's%204%20Halloween",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Five Nights at Freddy's 4 Halloween - Fun HTML5 game",
@@ -10981,7 +10981,7 @@
   {
     "id": 497,
     "title": "gn code editor",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=gn%20code%20editor",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play gn code editor - Fun HTML5 game",
@@ -11003,7 +11003,7 @@
   {
     "id": 498,
     "title": "10 Minutes Till Dawn",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=10%20Minutes%20Till%20Dawn",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play 10 Minutes Till Dawn - Fun HTML5 game",
@@ -11025,7 +11025,7 @@
   {
     "id": 499,
     "title": "Game 431",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20431",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 431 - Fun HTML5 game",
@@ -11047,7 +11047,7 @@
   {
     "id": 500,
     "title": "Abandoned",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Abandoned",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Abandoned - Fun HTML5 game",
@@ -11069,7 +11069,7 @@
   {
     "id": 501,
     "title": "Yume Nikki",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Yume%20Nikki",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Yume Nikki - Fun HTML5 game",
@@ -11091,7 +11091,7 @@
   {
     "id": 502,
     "title": "God's Flesh",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=God's%20Flesh",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play God's Flesh - Fun HTML5 game",
@@ -11113,7 +11113,7 @@
   {
     "id": 503,
     "title": "Game 435",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20435",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 435 - Fun HTML5 game",
@@ -11135,7 +11135,7 @@
   {
     "id": 504,
     "title": "Abandoned",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Abandoned",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Abandoned - Fun HTML5 game",
@@ -11157,7 +11157,7 @@
   {
     "id": 505,
     "title": "Bouncemasters",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Bouncemasters",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Bouncemasters - Fun HTML5 game",
@@ -11179,7 +11179,7 @@
   {
     "id": 506,
     "title": "Abandoned",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Abandoned",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Abandoned - Fun HTML5 game",
@@ -11201,7 +11201,7 @@
   {
     "id": 507,
     "title": "Game 439",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20439",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 439 - Fun HTML5 game",
@@ -11223,7 +11223,7 @@
   {
     "id": 508,
     "title": "PICO-8 Cartridge",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=PICO-8%20Cartridge",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play PICO-8 Cartridge - Fun HTML5 game",
@@ -11245,7 +11245,7 @@
   {
     "id": 509,
     "title": "KittyToy",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=KittyToy",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play KittyToy - Fun HTML5 game",
@@ -11267,7 +11267,7 @@
   {
     "id": 510,
     "title": "PICO-8 Cartridge",
-    "category": "iframe",
+    "category": "racing",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=PICO-8%20Cartridge",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play PICO-8 Cartridge - Fun HTML5 game",
@@ -11289,7 +11289,7 @@
   {
     "id": 511,
     "title": "Adventure Drivers",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Adventure%20Drivers",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Adventure Drivers - Fun HTML5 game",
@@ -11311,7 +11311,7 @@
   {
     "id": 512,
     "title": "Ages of Conflict",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Ages%20of%20Conflict",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Ages of Conflict - Fun HTML5 game",
@@ -11333,7 +11333,7 @@
   {
     "id": 513,
     "title": "gn-math.github.io | Kindergarten",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=gn-math.github.io%20|%20Kindergarten",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play gn-math.github.io | Kindergarten - Fun HTML5 game",
@@ -11355,7 +11355,7 @@
   {
     "id": 514,
     "title": "gn-math.github.io | Kindergarten2",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=gn-math.github.io%20|%20Kindergarten2",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play gn-math.github.io | Kindergarten2 - Fun HTML5 game",
@@ -11377,7 +11377,7 @@
   {
     "id": 515,
     "title": "Nijika&#39;s Ahoge",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Nijika&#39;s%20Ahoge",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Nijika&#39;s Ahoge - Fun HTML5 game",
@@ -11399,7 +11399,7 @@
   {
     "id": 516,
     "title": "Game 448",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20448",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 448 - Fun HTML5 game",
@@ -11421,7 +11421,7 @@
   {
     "id": 517,
     "title": "Game 449",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Game%20449",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Game 449 - Fun HTML5 game",
@@ -11443,7 +11443,7 @@
   {
     "id": 518,
     "title": "Unity WebGL Player | Amanda The Adventurer",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Amanda%20The%20Adventurer",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Amanda The Adventurer - Fun HTML5 game",
@@ -11465,7 +11465,7 @@
   {
     "id": 519,
     "title": "Unity WebGL Player | Slender",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Slender",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Slender - Fun HTML5 game",
@@ -11487,7 +11487,7 @@
   {
     "id": 520,
     "title": "Unity WebGL Player | Station 141",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Station%20141",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Station 141 - Fun HTML5 game",
@@ -11509,7 +11509,7 @@
   {
     "id": 521,
     "title": "Unity WebGL Player | Station Saturn",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Station%20Saturn",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Station Saturn - Fun HTML5 game",
@@ -11531,7 +11531,7 @@
   {
     "id": 522,
     "title": "BLOODMONEY!",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=BLOODMONEY!",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play BLOODMONEY! - Fun HTML5 game",
@@ -11553,7 +11553,7 @@
   {
     "id": 523,
     "title": "BERGENTRUCK_201X",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=BERGENTRUCK_201X",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play BERGENTRUCK_201X - Fun HTML5 game",
@@ -11575,7 +11575,7 @@
   {
     "id": 524,
     "title": "UNDERTALE YELLOW",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=UNDERTALE%20YELLOW",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play UNDERTALE YELLOW - Fun HTML5 game",
@@ -11597,7 +11597,7 @@
   {
     "id": 525,
     "title": "Unity WebGL Player | Raft",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Raft",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Raft - Fun HTML5 game",
@@ -11619,7 +11619,7 @@
   {
     "id": 526,
     "title": "The Deadseat",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=The%20Deadseat",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play The Deadseat - Fun HTML5 game",
@@ -11641,7 +11641,7 @@
   {
     "id": 527,
     "title": "Unity WebGL Player | TheManFromTheWindow",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20TheManFromTheWindow",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | TheManFromTheWindow - Fun HTML5 game",
@@ -11663,7 +11663,7 @@
   {
     "id": 528,
     "title": "Unity WebGL Player | Fears To Fathom: Home Alone",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Fears%20To%20Fathom:%20Home%20Alone",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Fears To Fathom: Home Alone - Fun HTML5 game",
@@ -11685,7 +11685,7 @@
   {
     "id": 529,
     "title": "slither.io",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=slither.io",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play slither.io - Fun HTML5 game",
@@ -11707,7 +11707,7 @@
   {
     "id": 530,
     "title": "DEAD PLATE",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=DEAD%20PLATE",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play DEAD PLATE - Fun HTML5 game",
@@ -11729,7 +11729,7 @@
   {
     "id": 531,
     "title": "Lacey's Flash Games",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Lacey's%20Flash%20Games",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Lacey's Flash Games - Fun HTML5 game",
@@ -11751,7 +11751,7 @@
   {
     "id": 532,
     "title": "ChoppyOrc",
-    "category": "iframe",
+    "category": "arcade",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=ChoppyOrc",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play ChoppyOrc - Fun HTML5 game",
@@ -11773,7 +11773,7 @@
   {
     "id": 533,
     "title": "Unity WebGL Player | Cuphead",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Cuphead",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Cuphead - Fun HTML5 game",
@@ -11795,7 +11795,7 @@
   {
     "id": 534,
     "title": "Unity WebGL Player | Baldi's Basics Classic Remastered",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Baldi's%20Basics%20Classic%20Remastered",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Baldi's Basics Classic Remastered - Fun HTML5 game",
@@ -11817,7 +11817,7 @@
   {
     "id": 535,
     "title": "Unity WebGL Player | Baldi's Basics Plus",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Baldi's%20Basics%20Plus",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Baldi's Basics Plus - Fun HTML5 game",
@@ -11839,7 +11839,7 @@
   {
     "id": 536,
     "title": "Unity WebGL Player | Hollow Knight",
-    "category": "iframe",
+    "category": "action",
     "image": "https://via.placeholder.com/400x300/00d4ff/ffffff?text=Unity%20WebGL%20Player%20|%20Hollow%20Knight",
     "gif": "https://static.wikia.nocookie.net/1v1lol/images/0/08/Specopsshooting.gif/revision/latest?cb=20231212181410",
     "description": "Play Unity WebGL Player | Hollow Knight - Fun HTML5 game",
